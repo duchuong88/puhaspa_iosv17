@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "420223948572",
+    "firebase_url": "https://puha-spa-590ec-default-rtdb.firebaseio.com",
+    "project_id": "puha-spa-590ec",
+    "storage_bucket": "puha-spa-590ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420223948572:android:2da880723c85a10f5a8cd9",
+        "android_client_info": {
+          "package_name": "puha.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7lHgrfy2XtcsRGFr-c9pwiNKjo5Y6NVU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
